@@ -1,6 +1,6 @@
 {
   "name": "@gibme/finance",
-  "version": "24.0.0",
+  "version": "24.0.1",
   "description": "A simple collection of financial equations",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
